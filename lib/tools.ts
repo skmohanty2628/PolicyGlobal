@@ -41,4 +41,10 @@ export const TOOLS = [
     short: 'How long a lower rate takes to repay refinancing costs.',
     icon: '🔁',
   },
+  {
+    slug: 'loan-interest-rate-change-emi-tenure-calculator',
+    title: 'Loan Rate Change Calculator',
+    short: 'Higher EMI or longer tenure when your loan rate changes.',
+    icon: '📈',
+  },
 ];

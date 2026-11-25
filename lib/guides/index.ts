@@ -17,9 +17,10 @@ import { guide as g15 } from './percentage-deductibles';
 import { guide as g16 } from './refinance-break-even';
 import { guide as g17 } from './real-return';
 import { guide as g18 } from './insurance-complaints';
+import { guide as g19 } from './emi-or-tenure';
 
 export type { Guide };
-export const GUIDES: Guide[] = [g18, g17, g16, g15, g14, g9, g10, g11, g12, g13, g1, g2, g3, g4, g5, g6, g7, g8];
+export const GUIDES: Guide[] = [g19, g18, g17, g16, g15, g14, g9, g10, g11, g12, g13, g1, g2, g3, g4, g5, g6, g7, g8];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug) ?? null;
 export const guideWords = (g: Guide) =>
