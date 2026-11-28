@@ -316,3 +316,7 @@ Claude then must:
 - content/news/2026-11-27.json: 6 analysis (Tokyo core CPI 2.9% / core-core 2.5%, BOJ 1.25% to 1.50% Dec 18, Y40m loan +Y4,720/month; Black Friday 30% discount vs card APR 19.71%/23.96%, $350 at $25/month = $51-65 interest; NFIP 36 stopgaps since 2017, ~93 days each, 4.5M policies, $1.3T; India October GI premiums Rs 32,761 cr +10.5%, SAHI +21.29% = 13.9% share; UK savings tax 24/44/49% from Apr 2027, cash ISA cut scrapped; Germany 17-cent fuel rebate ends Dec 31, EUR 8.50/tank).
 - LinkedIn: no new connections sent (14 already sent earlier the same calendar day; pending 109). Nov 25, 26 and 27 posts are saved but unpublished because Claude cannot attach images without auto-approve.
 - TODO: update NFIP pieces after Dec 11; Tokyo/BOJ after Dec 18; India GDP after Nov 30.
+
+## Nov 28 daily run (Saturday)
+- content/news/2026-11-28.json: 6 analysis. US: Black Friday $13.1B (+11.1%, beat $12.9B forecast), Thanksgiving $7.1B, Cyber Week tracking ~$47.8B; 2026 Atlantic season 10 named / 1 hurricane (fewest since 1925), Isaias FL $735.5M on 68,071 claims. France Nov CPI 2.9% (energy 19.2%), Q3 GDP -0.2%. UK Nationwide 1% deposit 6x income at 5.99% (GBP 180k loan = ~GBP 1,025/month, ~41% of gross); NS&I bonds 5.21-5.35% vs CPI 3.6% (higher-rate real return negative). Canada Q3 GDP preview (1.3-1.5% annualized, due Nov 30), BoC Dec 9, prime 4.70%.
+- TODO: update Canada after Nov 30 GDP and Dec 9 BoC; India GDP Nov 30; Germany Nov CPI Nov 30; RBI Dec 4.
