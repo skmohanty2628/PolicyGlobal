@@ -320,3 +320,7 @@ Claude then must:
 ## Nov 28 daily run (Saturday)
 - content/news/2026-11-28.json: 6 analysis. US: Black Friday $13.1B (+11.1%, beat $12.9B forecast), Thanksgiving $7.1B, Cyber Week tracking ~$47.8B; 2026 Atlantic season 10 named / 1 hurricane (fewest since 1925), Isaias FL $735.5M on 68,071 claims. France Nov CPI 2.9% (energy 19.2%), Q3 GDP -0.2%. UK Nationwide 1% deposit 6x income at 5.99% (GBP 180k loan = ~GBP 1,025/month, ~41% of gross); NS&I bonds 5.21-5.35% vs CPI 3.6% (higher-rate real return negative). Canada Q3 GDP preview (1.3-1.5% annualized, due Nov 30), BoC Dec 9, prime 4.70%.
 - TODO: update Canada after Nov 30 GDP and Dec 9 BoC; India GDP Nov 30; Germany Nov CPI Nov 30; RBI Dec 4.
+
+## Nov 29 daily run (Sunday)
+- content/news/2026-11-29.json: United Fidelity Bank failure ($5.9B assets, $1.83B DIF cost = 31%, 7th failure of 2026, First Citizens); State Farm settles ~1,000 Oklahoma roof bad-faith suits; long-term care 92% premium rise ($10,826 by 2029, implied start ~$5,640); Florida 3rd DCA: $10k water damage cap also limits mold; OPEC+ holds Q1 2027 targets, first ministerial since UAE exit (capacity 4.85M vs quota 3.4M bpd, Brent ~$95 from ~$118); SBI expects 50bp RBI hike to 6% (Rs 50L/20y EMI +Rs 1,595).
+- TODO: confirm formal OPEC+ decision; RBI Dec 4 outcome; India GDP and Canada GDP Nov 30.
