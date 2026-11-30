@@ -324,3 +324,8 @@ Claude then must:
 ## Nov 29 daily run (Sunday)
 - content/news/2026-11-29.json: United Fidelity Bank failure ($5.9B assets, $1.83B DIF cost = 31%, 7th failure of 2026, First Citizens); State Farm settles ~1,000 Oklahoma roof bad-faith suits; long-term care 92% premium rise ($10,826 by 2029, implied start ~$5,640); Florida 3rd DCA: $10k water damage cap also limits mold; OPEC+ holds Q1 2027 targets, first ministerial since UAE exit (capacity 4.85M vs quota 3.4M bpd, Brent ~$95 from ~$118); SBI expects 50bp RBI hike to 6% (Rs 50L/20y EMI +Rs 1,595).
 - TODO: confirm formal OPEC+ decision; RBI Dec 4 outcome; India GDP and Canada GDP Nov 30.
+
+## Nov 30 daily run (Monday)
+- Search Console (3 months to Nov 28): 1 click, 60 impressions, CTR 1.7%, avg position 5.6. Page indexing: 27 indexed (up from 25), 538 not indexed (sitemap last read Nov 26). Indexing requested today: flood insurance guide, real-return guide. Still to request: refinance guide, Nov 24-30 analysis pieces.
+- content/news/2026-11-30.json: India Q2 GDP 7.9% (beat all 4 forecasts from our Nov 26 piece; SBI closest), Canada Q3 GDP 2.2% annualized (Q2 revised 4.1%, ~80% odds of hike to 2.75% Dec 9), Germany Nov CPI 2.6% / core 2.2%, Japan Oct retail +3.6% / output -1.6%, California 1-year non-renewal moratorium after Mile Post 18 Fire (~2,000 policies), ACE vs eBay $55.7M settlement coverage dispute.
+- LinkedIn connections still paused (invites silently failing; pending 109).
