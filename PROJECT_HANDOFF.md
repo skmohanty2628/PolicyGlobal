@@ -329,3 +329,10 @@ Claude then must:
 - Search Console (3 months to Nov 28): 1 click, 60 impressions, CTR 1.7%, avg position 5.6. Page indexing: 27 indexed (up from 25), 538 not indexed (sitemap last read Nov 26). Indexing requested today: flood insurance guide, real-return guide. Still to request: refinance guide, Nov 24-30 analysis pieces.
 - content/news/2026-11-30.json: India Q2 GDP 7.9% (beat all 4 forecasts from our Nov 26 piece; SBI closest), Canada Q3 GDP 2.2% annualized (Q2 revised 4.1%, ~80% odds of hike to 2.75% Dec 9), Germany Nov CPI 2.6% / core 2.2%, Japan Oct retail +3.6% / output -1.6%, California 1-year non-renewal moratorium after Mile Post 18 Fire (~2,000 policies), ACE vs eBay $55.7M settlement coverage dispute.
 - LinkedIn connections still paused (invites silently failing; pending 109).
+
+## Dec 1, 2026 (Tuesday)
+- Guide: lib/guides/deposit-insurance.ts, /guides/how-deposit-insurance-works-fdic-ncua-limits (FDIC and NCUA $250k per depositor, per institution, per category; joint $500k; trust $250k per beneficiary up to 5, $1.25M cap; NCUA trust rule effective Dec 1, 2026; worked example: $2.06M at one bank, $1.85M insured, $210k uninsured). relatedTool compound-interest-calculator. Registered as g21 in index.ts; added to Banking and Personal Finance in related.ts.
+- content/news/2026-12-01.json (6 articles, 3 analysis): Cyber Monday $15.2B-$15.6B forecast, BNPL share 7.1% vs 7.6% in 2023, discount cliff (analysis); RBA Dec 8 preview, A$600k loan math (analysis); Washington Dec 2025 floods $61.3M, NFIP vs private averages (analysis); NCUA trust rule $1.25M cap; India GST +27.2% to ₹2.16 lakh crore, refunds +113.6%; UK Nationwide 0.0% annual.
+- Validate passed; next build exit 0.
+- LinkedIn: post.png and post.md saved in linkedin post/2026-12-01. Nov 25 to Dec 1 posts still need manual publishing (image upload blocked from this session). Connection requests stay paused: invites were failing silently; withdraw old pending invites first.
+- Search Console still to request: deposit insurance guide, refinance guide, Nov 24 to Dec 1 analysis pieces.
