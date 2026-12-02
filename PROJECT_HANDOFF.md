@@ -361,3 +361,9 @@ Research findings (Google's site-wide helpful-content signal, YMYL finance is st
 - Publishing rule from now on: NO daily news. Per week: 1 guide (Tue or Fri), 1 calculator (Wed) at most, and an analysis piece only when we have our own calculation. Update the policyrix-daily-run skill accordingly.
 - Do NOT request AdSense review until Search Console shows steady clicks (few hundred a month).
 - One-off: run `python prune_removed_news.py` once after pulling, then delete that script.
+
+## Dec 2, 2026 (afternoon): author identity added
+- Owner approved the author bio. Author: Subham Mohanty, Founder and Editor (analytics engineer, MS AI and Business Analytics, USF). No employers named, no photo or LinkedIn link yet (owner has not chosen).
+- About and Masthead rewritten around guides, calculators and original analysis; guide pages are bylined "By Subham Mohanty" and schema author is a Person.
+- Analytics (GA4, week 29 Nov to 5 Dec): about 100 to 200 active users a day, 0 key events, about 1 view per session. Source breakdown still needed (Reports > Acquisition > Traffic acquisition). Search Console shows almost no Google clicks, so GA traffic is probably not search.
+- Next: first original data analysis from public datasets, then weekly guide and calculator cadence. Update the daily-run skill to stop daily news.

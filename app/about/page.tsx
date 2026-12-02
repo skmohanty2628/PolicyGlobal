@@ -21,7 +21,10 @@ export default function AboutPage() {
 
       <div className="prose prose-lg max-w-none space-y-6 text-slate-700">
         <p className="text-lg leading-relaxed">
-          <strong>PolicyRix</strong> is an independent global news and intelligence platform dedicated to covering the insurance and finance industries with accuracy, depth, and trust. We believe every person — whether a consumer comparing auto insurance, a CFO assessing reinsurance risk, or a regulator tracking global capital flows — deserves clear, verified, and actionable financial news.
+          <strong>PolicyRix</strong> helps people understand insurance and money decisions with plain-English guides, free calculators and original analysis. It is written and edited by Subham Mohanty, an analytics engineer with a Master&apos;s in AI and Business Analytics from the University of South Florida. He builds data pipelines and calculation tools for a living, and he applies that to insurance and finance: every number in a PolicyRix guide or calculator is recomputed in code before publishing, and every analysis shows its method and its limits.
+        </p>
+        <p>
+          PolicyRix is educational. It is not financial advice, and the author is not a licensed financial adviser. See the <Link href="/masthead" className="underline">masthead</Link> for how we source and correct our work.
         </p>
 
         <h2 className="font-serif font-bold text-navy-900 text-2xl mt-8 mb-4" style={{ color: '#0A1628' }}>
@@ -29,9 +32,9 @@ export default function AboutPage() {
         </h2>
         <ul className="space-y-3">
           {[
-            'Every story is sourced from verified, trusted publications including Reuters, AP, Bloomberg, FT, official regulatory bodies, and company press releases.',
-            'We do not publish AI-generated claims without verified third-party citations.',
-            'All articles include visible source attribution, source links, and verification status.',
+            'Figures come from named public sources such as regulators, central banks, statistical agencies and company filings, and each guide or analysis lists them.',
+            'We do not publish claims without a verifiable, named source.',
+            'Every calculation is recomputed in code, and worked examples match the calculators.',
             'Our focus is original work: free calculators, plain-English guides and analysis with our own labelled calculations. Where we cover a news event, we link the original source and add what it means for readers.',
             'We clearly distinguish between news, analysis, and informational content, and state what the data cannot tell us.',
           ].map((item, i) => (
@@ -48,13 +51,13 @@ export default function AboutPage() {
         <h2 className="font-serif font-bold text-navy-900 text-2xl mt-8 mb-4" style={{ color: '#0A1628' }}>
           Our Coverage
         </h2>
-        <p>PolicyRix covers the full spectrum of the global insurance and finance ecosystem: auto, life, health, and property insurance; banking and monetary policy; fintech and digital payments; capital markets regulation; loans and mortgages; and macroeconomic policy across 11 markets: the United States, India, the United Kingdom, Canada, Australia, the UAE, Singapore, Germany, France, Japan and South Korea.</p>
+        <p>PolicyRix covers insurance, banking, mortgages and personal finance, mainly in the United States, with analysis that sometimes compares other markets such as the United Kingdom, India, Canada and Australia.</p>
 
         <h2 className="font-serif font-bold text-navy-900 text-2xl mt-8 mb-4" style={{ color: '#0A1628' }}>
           What You Will Find Here
         </h2>
         <ul className="list-disc pl-6 space-y-2">
-          <li><strong>Daily Brief</strong> — the day’s key insurance and finance developments, each written up with context and linked to its original source.</li>
+          <li><strong>Analysis</strong> — our own calculations and comparisons built from published data, with a section on what the data cannot tell us.</li>
           <li><strong>Guides</strong> — plain-English explainers on how insurance, mortgages and personal finance products actually work. <Link href="/guides" className="underline">Browse guides</Link>.</li>
           <li><strong>Free tools</strong> — calculators for loan payments, life-insurance cover and deductible choices that run privately in your browser. <Link href="/tools" className="underline">Use the tools</Link>.</li>
         </ul>
@@ -67,7 +70,7 @@ export default function AboutPage() {
         <h2 className="font-serif font-bold text-navy-900 text-2xl mt-8 mb-4" style={{ color: '#0A1628' }}>
           Advertising
         </h2>
-        <p>PolicyRix is advertising-supported. Advertisers do not influence our editorial decisions. All ad placements are clearly labelled as advertisements. We do not accept sponsored content that is presented as editorial news.</p>
+        <p>PolicyRix may carry advertising in future. Advertisers will not influence what we publish, and any ads will be clearly labelled.</p>
 
         <div className="mt-8 flex gap-4 flex-wrap">
           <Link href="/masthead" className="px-5 py-2.5 rounded-lg font-bold text-sm text-navy-900"

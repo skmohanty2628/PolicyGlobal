@@ -5,14 +5,14 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 export const metadata: Metadata = {
   alternates: { canonical: '/masthead' },
   title: 'Masthead & Editorial Team',
-  description: 'Meet the editorial team behind PolicyRix, and read our corrections and sourcing policy.',
+  description: 'Who writes PolicyRix, how we source and check numbers, and how we handle corrections.',
 };
 
 const TEAM = [
   {
-    name: 'Subham',
-    role: 'Founder & Editor-in-Chief',
-    bio: 'Oversees editorial direction, sourcing standards, and day-to-day coverage decisions across PolicyRix. Responsible for final review of published stories and for responding to reader-flagged corrections.',
+    name: 'Subham Mohanty',
+    role: 'Founder and Editor',
+    bio: 'Subham is an analytics engineer with a Master\'s in AI and Business Analytics from the University of South Florida. He builds data pipelines and calculation tools for a living, and he applies that to insurance and finance: every number in a PolicyRix guide or calculator is recomputed in code before publishing, and every analysis shows its method and its limits. PolicyRix is educational. It is not financial advice, and Subham is not a licensed financial adviser.',
   },
 ];
 
@@ -58,8 +58,8 @@ export default function MastheadPage() {
         </h2>
         <ul className="space-y-3">
           {[
-            'Every article is sourced from verified, publicly available reporting — including Reuters, AP, Bloomberg, CNBC, official regulatory bodies, and company press releases.',
-            'Source names and links are displayed on every article, along with a verification status.',
+            'Figures come from named public sources such as regulators, central banks, statistical agencies and company filings, and each guide or analysis lists them.',
+            'Every calculation is recomputed in code before publishing, and every analysis states what the data cannot tell us.',
             'We do not republish or copy source text. Our own pieces are guides, calculators and analysis with labelled calculations, and any news we cover links to the original source.',
             'We do not publish claims that lack a verifiable, named source.',
           ].map((item, i) => (
