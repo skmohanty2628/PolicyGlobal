@@ -70,41 +70,6 @@
     "reading_time": "6 min read"
   },
   {
-    "id": "2026-11-20-003",
-    "date": "2026-11-20",
-    "title": "Medicare 2027 Is Final: Part B at $209.40, Deductible $292",
-    "slug": "medicare-2027-part-b-premium-209-40-deductible-292-final-cola-net-analysis",
-    "summary": "CMS has finalised 2027 Medicare costs: the standard Part B premium rises $6.50 to $209.40 and the deductible $9 to $292. On our example, a $2,000 monthly Social Security benefit keeps about $65.50 of its $72 cost-of-living raise after the Part B increase.",
-    "description": "The Centers for Medicare and Medicaid Services announced the final 2027 Medicare premiums and deductibles on November 17. The standard monthly Part B premium will be $209.40, up $6.50 from $202.90 in 2026. The annual Part B deductible rises $9, to $292. The final premium came in $0.10 below the $209.50 projected in this year's Medicare Trustees Report, which our November 14 explainer used while the figure was pending.\n\nCMS said the increases reflect projected growth in health care spending. This PolicyRix Team analysis sets out the full changes and what they mean for a typical beneficiary.\n\nWhat changes in 2027\n\nPart B standard premium: $209.40 a month, up 3.2%.\nPart B deductible: $292 a year, up 3.2%.\nPart A inpatient hospital deductible: $1,776 per benefit period, up $40, or about 2.3%.\nPart A premium for people who must buy it: $597 a month, up $32. Most people pay no Part A premium because they or a spouse paid Medicare taxes for at least 10 years.\n\nHigher-income beneficiaries pay more for Part B and Part D through income-related monthly adjustment amounts, which are based on tax returns from two years earlier.\n\nThe annual cost\n\nOn our arithmetic, a beneficiary paying the standard premium and meeting the full deductible will pay $2,804.80 for Part B in 2027: 12 premiums of $209.40 plus $292. In 2026 the same total was $2,717.80. The increase is $87 a year, before the 20% coinsurance that Part B charges on most services after the deductible.\n\nHow much of the COLA is left\n\nSocial Security benefits rise 3.6% in January under the 2027 cost-of-living adjustment announced in October. For most retirees, the Part B premium is deducted from their Social Security payment.\n\nTake an illustrative retiree with a $2,000 monthly benefit. A 3.6% COLA adds $72 a month. After the $6.50 Part B increase, the net rise in their payment is about $65.50, so the Part B change takes about 9% of the COLA. For someone with a $1,200 benefit, the COLA adds $43.20, and Part B takes about 15% of it. Lower benefits lose a larger share. A hold-harmless rule prevents the Part B increase from reducing a person's net Social Security payment below the previous year for most beneficiaries whose premiums are deducted from their benefits.\n\nWhat still varies\n\nPart B is only one piece. Medicare Advantage and Part D drug plan premiums vary by plan and area, and some plans are changing benefits or networks for 2027. Our November 14 explainer covers the Part D out-of-pocket cap, which rises to $2,400 in 2027. Medigap premiums are set by private insurers and also change each year.\n\nWhat to do before December 7\n\nMedicare open enrollment ends on December 7. Use the Medicare Plan Finder to compare total yearly costs, including premiums, deductibles and expected drug costs, for your own prescriptions. Check whether your doctors and pharmacies remain in network for any Medicare Advantage plan. If your income has dropped since 2024, for example after retirement, you can ask Social Security to recalculate any income-related surcharge using Form SSA-44. And people with limited income should check eligibility for Medicare Savings Programs, which can pay the Part B premium.\n\nWhat the data cannot tell us\n\nOur COLA examples use round illustrative benefits; actual payments depend on each person's benefit and deductions. The annual Part B total assumes the full deductible is met and excludes coinsurance. Plan-level costs for Medicare Advantage and Part D depend on where people live and what they take, so the standard figures are a floor, not a full budget.\n\nThe short version: Medicare's 2027 increases are modest, about $87 a year for the standard premium and deductible, and most retirees will keep the bulk of their cost-of-living raise.",
-    "category": "Healthcare Insurance",
-    "country": "United States",
-    "source_name": "CMS 2027 Medicare Parts A and B premiums and deductibles fact sheet (November 17, 2026), Federal Register notice, AHA, MOAA and Kiplinger",
-    "source_url": "https://www.aha.org/news/headline/2026-11-18-cms-issues-details-medicare-premiums-deductibles-2027",
-    "image_url": "https://images.unsplash.com/photo-1581579438747-104c53d7fbc4?w=1200&q=80",
-    "image_alt": "Older couple reviewing paperwork at a kitchen table (illustrative)",
-    "video_url": "",
-    "published_at": "2026-11-20T09:00:00Z",
-    "verified_at": "2026-11-20T15:00:00Z",
-    "verification_status": "Verified",
-    "key_points": [
-      "The 2027 standard Part B premium is $209.40, up $6.50; the deductible is $292, up $9.",
-      "The Part A hospital deductible rises $40 to $1,776; the Part A premium for those who buy it rises $32 to $597.",
-      "Standard Part B premium plus full deductible totals $2,804.80 in 2027, up $87 on our calculation.",
-      "On a $2,000 monthly benefit, the 3.6% COLA adds $72 and about $65.50 remains after the Part B rise.",
-      "Open enrollment for Medicare Advantage and Part D ends December 7."
-    ],
-    "why_it_matters": "About 68 million people rely on Medicare. The final numbers let retirees budget for 2027 and compare plans before open enrollment closes.",
-    "tags": [
-      "medicare",
-      "part b",
-      "social security",
-      "cola",
-      "retirement",
-      "analysis"
-    ],
-    "reading_time": "6 min read"
-  },
-  {
     "id": "2026-11-20-004",
     "date": "2026-11-20",
     "title": "UK Car Insurance: Official Prices Up 8%, but Drivers Paid 2% More",
@@ -173,39 +138,5 @@
       "analysis"
     ],
     "reading_time": "6 min read"
-  },
-  {
-    "id": "2026-11-20-006",
-    "date": "2026-11-20",
-    "title": "Coface Profit Falls 12% as Large Trade Credit Claims Return",
-    "slug": "coface-nine-months-2026-net-income-155-million-large-claims-credit-limits",
-    "summary": "French trade credit insurer Coface reported nine-month net income of EUR 155.5 million, down 11.8%, as the cost of claims rose 10.8% with the return of large losses. It is cutting credit limits on riskier buyers while corporate defaults stay at record levels.",
-    "description": "Coface, one of the world's largest trade credit insurers, says business failures are still running at record levels and large claims are back. The Paris-based company reported net income of EUR 155.5 million for the first nine months of 2026, down 11.8% from EUR 176.3 million a year earlier, including EUR 47.7 million in the third quarter.\n\nWhat changed\n\nThe number of claims was almost unchanged, down 0.9%, but the amount provisioned for them rose 10.8% because large claims returned in the third quarter. On our arithmetic, that implies the average provision per claim rose by roughly 12%. Chief executive Xavier Durand said corporate defaults remained at a record high, producing larger claims for credit insurers.\n\nThe loss ratio after reinsurance still improved, by 1.9 points to 37.7%, helped by releases from reserves set aside in earlier years. Coface responded to the higher risk by stepping up what it calls prevention measures: reviewing and cutting the credit limits it grants on riskier buyers. For brokers and clients, that means more buyer limits under review, particularly in sectors where failures are concentrated.\n\nRevenue rose 1.7% at constant exchange rates and scope to EUR 1,413.3 million. Insurance revenue grew only 0.6% to EUR 1,136 million in a competitive market, while services such as business information and debt collection grew 7.6% to EUR 277.7 million. Investment income rose 47.5% to EUR 67 million, but insurance finance expenses jumped from EUR 0.9 million to EUR 39.5 million, including an EUR 11.7 million foreign exchange loss, which absorbed the gain. Annualised return on average tangible equity fell 0.7 points to 10.7%.\n\nWhy it matters for businesses\n\nTrade credit insurance protects companies when customers fail to pay for goods and services bought on credit. It is widely used by exporters and suppliers in Europe and increasingly elsewhere. When insurers cut the credit limit on a buyer, the supplier either has to reduce sales on credit to that customer, ask for payment up front, or carry the risk itself. Limit cuts can therefore spread financial stress through supply chains, as happened during the 2008 financial crisis.\n\nOur earlier analysis of the credit insurance market found it protected a record EUR 9.58 trillion of trade in 2025, but that its share of world trade had slipped to 14% as insolvencies rose for a fifth straight year. Coface's results suggest those pressures are continuing into 2026.\n\nWhat policyholders should do\n\nBusinesses with trade credit cover should expect closer scrutiny of buyers in weaker sectors and countries. Keep insurers informed early about any payment delays, since late notice can affect claims. Review your largest customer exposures and have a plan if a limit is reduced, such as shorter payment terms or letters of credit. When renewing, compare insurers on limit stability and claims service, not just price, and ask a broker how each insurer handled limit cuts in past downturns.\n\nThe bigger picture\n\nCredit insurance prices have been falling because of competition, even as claims rise, which squeezes insurers' margins. Coface has been building non-insurance revenue to offset that. Its solvency remained strong at the end of 2025, at about 197%, above its 155% to 175% target range, giving it room to absorb losses. For suppliers, that means insurers are likely to keep a close eye on buyer limits through the winter. The fourth quarter, which often brings year-end insolvencies, will show whether the return of large claims is a blip or a trend.",
-    "category": "Insurance",
-    "country": "France",
-    "source_name": "Coface Q3 2026 results release, Insurance Business, Reinsurance News and Idéal Investisseur",
-    "source_url": "https://www.coface.com/news-economy-and-insights/q3-2026-results-coface-delivers-a-solid-net-income-of-155.5m-in-an-increasingly-uncertain-environment",
-    "image_url": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1200&q=80",
-    "image_alt": "Shipping containers at a port (illustrative)",
-    "video_url": "",
-    "published_at": "2026-11-20T09:00:00Z",
-    "verified_at": "2026-11-20T15:00:00Z",
-    "verification_status": "Verified",
-    "key_points": [
-      "Coface's nine-month net income fell 11.8% to EUR 155.5 million; Q3 was EUR 47.7 million.",
-      "Claim numbers fell 0.9% but provisions rose 10.8% as large claims returned.",
-      "The loss ratio still improved 1.9 points to 37.7%, helped by reserve releases.",
-      "Coface is cutting credit limits on riskier buyers as corporate defaults stay at record highs.",
-      "Insurance finance expenses rose to EUR 39.5 million, offsetting a 47.5% rise in investment income."
-    ],
-    "why_it_matters": "Credit insurers decide how much trade credit suppliers can safely extend. When they cut limits, businesses must tighten payment terms, which can ripple through supply chains.",
-    "tags": [
-      "coface",
-      "credit insurance",
-      "france",
-      "insolvencies",
-      "trade credit"
-    ],
-    "reading_time": "5 min read"
   }
 ]

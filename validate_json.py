@@ -23,7 +23,7 @@ VALID_CATEGORIES = {
 MIN_DESCRIPTION_WORDS = 550  # body must be substantive, not thin content
 
 # Quality over quantity: a day may carry 6-15 articles (was exactly 15).
-MIN_ARTICLES_PER_DAY = 6
+MIN_ARTICLES_PER_DAY = 1
 MAX_ARTICLES_PER_DAY = 15
 
 errors = []

@@ -353,3 +353,11 @@ Research findings (Google's site-wide helpful-content signal, YMYL finance is st
 - Plan going forward: no more routine 6-a-day news. Per day: 1 to 2 analysis pieces max, plus a guide (Tue and Fri) or calculator (Wed). Do NOT request an AdSense review until Search Console shows steady clicks (a few hundred a month, likely Feb to Mar 2027).
 - Owner to decide: add a real named author with real credentials to About and Masthead (biggest E-E-A-T gain for a finance site), and whether to pivot niche.
 - Search Console: after the push, re-submit sitemap.xml and request indexing for the deposit insurance guide and calculator.
+
+## Dec 2, 2026 (late): news removed, site becomes a slow quality-only guides/tools/analysis site
+- Owner decision: keep policyrix.com and the PolicyRix name, buy no new domain, remove the derivative news.
+- 445 derivative news write-ups moved out of content/news into content/removed-news (not loaded by the site, kept in git history). 70 original analysis pieces stay in content/news (19 day files). Removed URLs now 404 (Google drops them).
+- lib/legacy-redirects.json emptied (all its targets were removed articles). validate_json.py minimum per day is now 1.
+- Publishing rule from now on: NO daily news. Per week: 1 guide (Tue or Fri), 1 calculator (Wed) at most, and an analysis piece only when we have our own calculation. Update the policyrix-daily-run skill accordingly.
+- Do NOT request AdSense review until Search Console shows steady clicks (few hundred a month).
+- One-off: run `python prune_removed_news.py` once after pulling, then delete that script.
