@@ -60,7 +60,7 @@ export default function MastheadPage() {
           {[
             'Every article is sourced from verified, publicly available reporting — including Reuters, AP, Bloomberg, CNBC, official regulatory bodies, and company press releases.',
             'Source names and links are displayed on every article, along with a verification status.',
-            'Our team rewrites and paraphrases all content in our own words. We do not republish or copy source text.',
+            'We do not republish or copy source text. Our own pieces are guides, calculators and analysis with labelled calculations, and any news we cover links to the original source.',
             'We do not publish claims that lack a verifiable, named source.',
           ].map((item, i) => (
             <li key={i} className="flex items-start gap-3">

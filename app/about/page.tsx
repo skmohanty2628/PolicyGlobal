@@ -32,8 +32,8 @@ export default function AboutPage() {
             'Every story is sourced from verified, trusted publications including Reuters, AP, Bloomberg, FT, official regulatory bodies, and company press releases.',
             'We do not publish AI-generated claims without verified third-party citations.',
             'All articles include visible source attribution, source links, and verification status.',
-            'Our editorial team rewrites and paraphrases all content — we do not copy from sources.',
-            'We clearly distinguish between news, analysis, and informational content.',
+            'Our focus is original work: free calculators, plain-English guides and analysis with our own labelled calculations. Where we cover a news event, we link the original source and add what it means for readers.',
+            'We clearly distinguish between news, analysis, and informational content, and state what the data cannot tell us.',
           ].map((item, i) => (
             <li key={i} className="flex items-start gap-3">
               <span className="mt-1 w-5 h-5 rounded-full flex-shrink-0 text-xs font-bold flex items-center justify-center text-navy-900"

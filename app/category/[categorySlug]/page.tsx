@@ -16,6 +16,7 @@ export async function generateMetadata({ params }: { params: { categorySlug: str
   const label = slugToLabel(params.categorySlug);
   return {
     alternates: { canonical: `/category/${params.categorySlug}` },
+    robots: { index: false, follow: true },
     title: `${label} News`,
     description: `Latest verified ${label} news from PolicyRix — global coverage across insurance, finance, and regulation.`,
   };

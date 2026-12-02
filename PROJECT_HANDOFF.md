@@ -343,3 +343,13 @@ Claude then must:
 - Validate passed; next build exit 0.
 - LinkedIn: post.png and post.md saved in linkedin post/2026-12-02. Nov 25 to Dec 2 posts still need manual publishing. Connection requests still paused.
 - Search Console still to request: deposit insurance calculator and guide, refinance guide, Nov 24 to Dec 2 analysis pieces.
+
+## Dec 2, 2026 (evening): indexing reset after AdSense "Low value content" (policyrix.com and divyastotram.com both flagged)
+Research findings (Google's site-wide helpful-content signal, YMYL finance is strictest, recovery takes months, pruning thin or derivative pages is the main lever):
+- lib/indexable.ts now indexes ONLY original PolicyRix analysis (source_name starting "PolicyRix Team analysis", plus the Texas deductible piece): 70 of 515 articles. The other 445 news write-ups stay readable but are noindex and out of the sitemap.
+- Category and country listing pages are noindex and out of the sitemap. /daily/* was already noindex.
+- Sitemap now holds static pages, all guides, all tools and the 70 analysis pieces.
+- About and Masthead copy no longer say we rewrite or paraphrase news.
+- Plan going forward: no more routine 6-a-day news. Per day: 1 to 2 analysis pieces max, plus a guide (Tue and Fri) or calculator (Wed). Do NOT request an AdSense review until Search Console shows steady clicks (a few hundred a month, likely Feb to Mar 2027).
+- Owner to decide: add a real named author with real credentials to About and Masthead (biggest E-E-A-T gain for a finance site), and whether to pivot niche.
+- Search Console: after the push, re-submit sitemap.xml and request indexing for the deposit insurance guide and calculator.

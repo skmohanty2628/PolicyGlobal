@@ -65,5 +65,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticPages, ...guidePages, ...toolPages, ...articlePages, ...categoryPages, ...countryPages];
+  // Category and country listing pages are noindex (thin lists), so they are not in the sitemap.
+  return [...staticPages, ...guidePages, ...toolPages, ...articlePages];
 }
