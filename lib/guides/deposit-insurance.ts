@@ -7,8 +7,8 @@ export const guide: Guide = {
   category: "Banking",
   readingMinutes: 9,
   published: '2026-12-01',
-  updated: '2026-12-01',
-  relatedTool: "compound-interest-calculator",
+  updated: '2026-12-02',
+  relatedTool: "deposit-insurance-coverage-calculator",
   intro: "Most people know that bank deposits are insured up to $250,000. Fewer know that the limit applies per depositor, per institution and per ownership category, which means a family can have well over $250,000 insured at one bank, or less than they think. This guide explains how US deposit insurance works at banks (the FDIC) and credit unions (the NCUA), how the main ownership categories add up, how the trust account rule changed (for credit unions, from December 1, 2026), what deposit insurance never covers, and what happens to your money if an institution fails. It ends with a worked example for a couple with five accounts at one bank, recomputed line by line.",
   sections: [
     {
@@ -88,7 +88,7 @@ export const guide: Guide = {
       heading: "How to check your own coverage",
       paragraphs: [
         "List every deposit account you hold at each institution, noting who owns it, how it is titled and who the named beneficiaries are. Group the accounts by institution, then by ownership category, and apply the limits above.",
-        "The FDIC's Electronic Deposit Insurance Estimator (EDIE) and the NCUA's Share Insurance Estimator do this calculation for you. If anything is close to a limit, remember that interest will push it over in time. Spreading money across institutions, adding joint ownership or naming additional beneficiaries can all raise coverage, but titling changes have estate and tax consequences, so check with a professional before restructuring large sums. To see how much interest a large balance earns, and therefore how quickly it can drift over a limit, the compound interest calculator linked on this page shows the growth year by year.",
+        "The FDIC's Electronic Deposit Insurance Estimator (EDIE) and the NCUA's Share Insurance Estimator do this calculation for you. If anything is close to a limit, remember that interest will push it over in time. Spreading money across institutions, adding joint ownership or naming additional beneficiaries can all raise coverage, but titling changes have estate and tax consequences, so check with a professional before restructuring large sums. Our deposit insurance coverage calculator, linked on this page, applies these rules category by category for one or two people at a single institution, and its defaults reproduce the Maria and Tom example above.",
       ],
     },
   ],

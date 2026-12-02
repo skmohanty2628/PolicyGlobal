@@ -336,3 +336,10 @@ Claude then must:
 - Validate passed; next build exit 0.
 - LinkedIn: post.png and post.md saved in linkedin post/2026-12-01. Nov 25 to Dec 1 posts still need manual publishing (image upload blocked from this session). Connection requests stay paused: invites were failing silently; withdraw old pending invites first.
 - Search Console still to request: deposit insurance guide, refinance guide, Nov 24 to Dec 1 analysis pieces.
+
+## Dec 2, 2026 (Wednesday)
+- Calculator: /tools/deposit-insurance-coverage-calculator (components/tools/DepositInsuranceCalculator.tsx, app/tools/deposit-insurance-coverage-calculator/page.tsx + explainer.tsx, lib/tools.ts). Defaults match the deposit insurance guide's worked example: $2,060,000 total, $1,850,000 insured (89.8%), $210,000 uninsured. Trust with 0 beneficiaries counts as single; beneficiaries capped at 5; joint cap = owners x $250k. Paired guide (deposit-insurance.ts) now has relatedTool deposit-insurance-coverage-calculator, updated 2026-12-02. Added to the Banking tools in related.ts.
+- content/news/2026-12-02.json (6 articles, 3 analysis): Australia Q3 GDP 0.3% (analysis); J.D. Power digital claims, total loss gap (analysis); RBI Dec 4 25 vs 50 bp EMI maths (analysis); MBA refinance -55% YoY; American Family closes $1.2B Bowhead deal; UK Go.Compare car insurance £404.
+- Validate passed; next build exit 0.
+- LinkedIn: post.png and post.md saved in linkedin post/2026-12-02. Nov 25 to Dec 2 posts still need manual publishing. Connection requests still paused.
+- Search Console still to request: deposit insurance calculator and guide, refinance guide, Nov 24 to Dec 2 analysis pieces.

@@ -1,0 +1,15 @@
+export default function Explainer() {
+  return (
+    <section className="mt-10 space-y-4 text-slate-700 leading-relaxed">
+      <h2 className="font-serif font-bold text-2xl mt-10 mb-3" style={{ color: '#0A1628' }}>What the calculator does</h2>
+      <p>US deposit insurance covers up to $250,000 per depositor, per insured institution, per ownership category. The calculator groups your balances at one bank or credit union into those categories, applies the limit for each one and shows how much would be left uninsured if the institution failed. The rules are the same for FDIC-insured banks and, since December 1, 2026, for trust accounts at NCUA-insured credit unions.</p>
+      <h2 className="font-serif font-bold text-2xl mt-10 mb-3" style={{ color: '#0A1628' }}>How each category is counted</h2>
+      <p>Single accounts in one person's name are added together and covered up to $250,000. Joint accounts are covered up to $250,000 per co-owner, so $500,000 for two owners, as long as every owner is a person with equal withdrawal rights. Trust and payable on death accounts are covered at $250,000 per eligible beneficiary, counting at most five, so the maximum is $1.25 million per owner. A trust account with no eligible beneficiary is treated as the owner's single account, which the calculator does when you enter zero beneficiaries. IRA deposits and accounts owned by a business each have their own $250,000 limit.</p>
+      <h2 className="font-serif font-bold text-2xl mt-10 mb-3" style={{ color: '#0A1628' }}>The default example</h2>
+      <p>The defaults match the worked example in our guide: $180,000 in your own name, $260,000 in your partner's, a $420,000 joint account, a $900,000 payable on death account naming three children and a $300,000 IRA. Of the $2,060,000 total, $1,850,000 (89.8%) is insured and $210,000 is not: $150,000 of the trust account, $50,000 of the IRA and $10,000 of your partner's savings. A second example: a credit union member with $1.6 million in trust accounts naming six beneficiaries is capped at five, so $1.25 million is insured and $350,000 is not.</p>
+      <h2 className="font-serif font-bold text-2xl mt-10 mb-3" style={{ color: '#0A1628' }}>What the tool leaves out</h2>
+      <p>The calculator covers the common categories for one or two people. It does not handle employee benefit plans, government accounts, accounts with more than two trust owners, or the special rules for irrevocable trusts with contingent interests. It assumes each beneficiary is eligible and named on all of the owner's trust accounts at that institution. Investments such as stocks, funds, annuities and crypto are never covered, even if bought through a bank. For an official answer, use the FDIC's Electronic Deposit Insurance Estimator or the NCUA's Share Insurance Estimator, or ask your institution.</p>
+      <p>This is an educational estimate, not advice. For the full explanation, read our guide: <a className="underline" href="/guides/how-deposit-insurance-works-fdic-ncua-limits">How Deposit Insurance Works: FDIC and NCUA Limits, Categories and Trusts</a>.</p>
+    </section>
+  );
+}

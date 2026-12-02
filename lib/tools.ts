@@ -47,4 +47,10 @@ export const TOOLS = [
     short: 'Higher EMI or longer tenure when your loan rate changes.',
     icon: '📈',
   },
+  {
+    slug: 'deposit-insurance-coverage-calculator',
+    title: 'Deposit Insurance Coverage Calculator',
+    short: 'How much of your money at one bank or credit union is insured.',
+    icon: '🏦',
+  },
 ];
