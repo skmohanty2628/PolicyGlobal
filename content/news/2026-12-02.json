@@ -103,5 +103,39 @@
       "analysis"
     ],
     "reading_time": "5 min read"
+  },
+  {
+    "id": "2026-12-02-004",
+    "date": "2026-12-02",
+    "title": "US Bank Deposits: $8.9 Trillion Sit Above the Insurance Limit",
+    "slug": "fdic-insured-uninsured-deposits-share-2026-analysis",
+    "summary": "Our analysis of FDIC data finds insured deposits at 55.3% of insured plus uninsured money in September 2026, down from 58.2% in March 2023. Uninsured deposits grew 17.7%, insured only 4.5%, and 17 big banks hold 67.6% of the uninsured total.",
+    "description": "Most people know that the Federal Deposit Insurance Corporation (FDIC) protects bank deposits up to $250,000. Fewer know how much of the system's money sits above that line. We pulled the FDIC's own bank-by-bank financial data for the quarter ended September 30, 2026, and compared it with March 31, 2023, the quarter in which Silicon Valley Bank and Signature Bank failed. The picture is that the share of US bank deposits covered by insurance has slipped, not improved.\n\nWhat the data shows\n\nOn September 30, 2026, the 4,214 banks in our sample reported about $10.94 trillion of estimated insured deposits and about $8.86 trillion of estimated uninsured deposits. Insured money is therefore 55.3% of the two combined. Three and a half years earlier, on March 31, 2023, the 4,681 banks in the sample held $10.47 trillion insured and $7.53 trillion uninsured, an insured share of 58.2%.\n\nBetween those two dates, uninsured deposits grew by about $1.33 trillion, or 17.7%. Insured deposits grew by about $0.47 trillion, or 4.5%. In other words, the pool of money that sits above the limit has grown almost four times as fast as the pool that sits under it. This is our own calculation from the FDIC figures, and the method is described below.\n\nWhere the uninsured money sits\n\nSize matters more than anything else in this data. The 17 banks with more than $250 billion in assets had an insured share of 48.1% in September 2026, down from 51.9% for the 14 banks in that group in March 2023. Banks between $50 billion and $250 billion had 61.5%. Banks between $10 billion and $50 billion had 66.0%, banks between $1 billion and $10 billion had 66.8%, and the 3,160 banks under $1 billion had 73.2%.\n\nThe largest banks also hold most of the money above the limit. Those 17 institutions account for about $5.99 trillion of the $8.86 trillion in uninsured deposits, which is 67.6%. Businesses and institutions, which keep balances far above $250,000 for payroll and operations, are the likely reason, though the data we used does not tell us who the depositors are.\n\nA smaller group of banks is far more exposed than the average. In our September 2026 sample, 239 banks reported that more than half of their deposits are uninsured. In March 2023 that number was 255. The count has barely changed, so the rise in uninsured money is concentrated in the biggest institutions, not spread across many small ones.\n\nWhat this means for you\n\nNone of this suggests that your own money is at risk. The FDIC limit applies per depositor, per insured bank, per ownership category, so a household can be fully covered across several banks or several account types. The point is narrower: the system as a whole holds a lot of money above the limit, and whether you are one of the people holding it depends on your own balances. A couple with a joint account, two single accounts and a trust at one bank can easily have more than $250,000 in some categories and less in others. Our deposit insurance coverage calculator and the guide on how deposit insurance works walk through that count with your own numbers.\n\nHow we calculated this\n\nWe used the FDIC's public BankFind financial data for each bank, report dates March 31, 2023 and September 30, 2026. For every bank we took the reported estimated insured deposits and estimated uninsured deposits, summed them across banks, and computed insured share as insured divided by the sum of insured and uninsured. We excluded banks that reported no deposits or had missing fields. We grouped banks by total assets into five size bands. Figures are rounded, and every ratio in this article was recomputed in code from the downloaded data.\n\nWhat the data cannot tell us\n\nFirst, the insured and uninsured figures are estimates reported by the banks themselves, not audited FDIC counts. Second, in our data insured plus uninsured deposits came to 5.7% less than total deposits in September 2026, and 4.3% less in March 2023. We did not confirm what makes up that gap, and it may include deposits that neither measure captures, such as some foreign-office balances, so our shares describe the insured and uninsured measures only. Third, the sample changed between dates because banks merged, failed or crossed size bands, so a bank group is not the same set of institutions in both periods. Fourth, a high uninsured share does not mean a bank is unsafe, and the data says nothing about any single bank's health. Finally, we cannot see how many depositors are above the limit, only how many dollars are.",
+    "category": "Banking",
+    "country": "United States",
+    "source_name": "PolicyRix Team analysis of FDIC BankFind financial data (report dates March 31, 2023 and September 30, 2026)",
+    "source_url": "https://banks.data.fdic.gov/bankfind-suite/",
+    "image_url": "https://images.unsplash.com/photo-1501167786227-4cba60f6d58f?w=1200&q=80",
+    "image_alt": "Bank building with columns (illustrative)",
+    "video_url": "",
+    "published_at": "2026-12-02T17:00:00Z",
+    "verified_at": "2026-12-02T17:00:00Z",
+    "verification_status": "Verified",
+    "key_points": [
+      "Insured deposits were 55.3% of insured plus uninsured deposits in September 2026, down from 58.2% in March 2023.",
+      "Uninsured deposits grew about $1.33 trillion (17.7%) while insured deposits grew about $0.47 trillion (4.5%).",
+      "The 17 banks above $250 billion in assets hold about 67.6% of all uninsured deposits.",
+      "239 banks reported that more than half of their deposits are uninsured, versus 255 in March 2023.",
+      "Figures are bank-reported estimates and the sample differs between dates, so treat the shares as indicative."
+    ],
+    "why_it_matters": "The $250,000 limit applies per depositor, bank and ownership category, so check your own balances with a coverage calculator rather than assuming you are covered.",
+    "tags": [
+      "fdic",
+      "deposit-insurance",
+      "banking",
+      "analysis",
+      "united-states"
+    ],
+    "reading_time": "5 min read"
   }
 ]
