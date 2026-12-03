@@ -367,3 +367,8 @@ Research findings (Google's site-wide helpful-content signal, YMYL finance is st
 - About and Masthead rewritten around guides, calculators and original analysis; guide pages are bylined "By Subham Mohanty" and schema author is a Person.
 - Analytics (GA4, week 29 Nov to 5 Dec): about 100 to 200 active users a day, 0 key events, about 1 view per session. Source breakdown still needed (Reports > Acquisition > Traffic acquisition). Search Console shows almost no Google clicks, so GA traffic is probably not search.
 - Next: first original data analysis from public datasets, then weekly guide and calculator cadence. Update the daily-run skill to stop daily news.
+
+## Dec 3, 2026: CPI home insurance analysis
+- New analysis content/news/2026-12-03.json (id 2026-12-03-001): CPI tenants and household insurance (+15.6% Jan 2019 to Oct 2026) vs all items (+34.1%); BLS excludes homeowners structure and liability coverage; weight 0.292% vs OER 26.204%.
+- Data route: api.bls.gov hit its daily request limit from the workspace and download.bls.gov returns 403 (do not work around). Used FRED fredgraph.csv (BLS series republished). FRED has no motor vehicle insurance or health insurance CPI ids that worked (CUUR0000SETE and SEME gave 404). October 2025 value is missing in CPI series.
+- FDIC article and author bio confirmed live on Dec 2. GA4 traffic is about 98% Direct with 1s engagement (bot-like); only Search Console clicks and Organic Search sessions count.

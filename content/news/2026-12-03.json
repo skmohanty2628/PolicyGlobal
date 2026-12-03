@@ -1,0 +1,36 @@
+[
+  {
+    "id": "2026-12-03-001",
+    "date": "2026-12-03",
+    "title": "The Inflation Index That Barely Measures Home Insurance",
+    "slug": "cpi-tenants-household-insurance-vs-inflation-2019-2026-analysis",
+    "summary": "Our analysis of CPI data from January 2019 to October 2026 finds the tenants and household insurance index up 15.6% against 34.1% for all items, because BLS excludes most homeowners coverage and gives the category a 0.292% weight.",
+    "description": "When homeowners say their insurance bill has jumped, the official inflation figures do not seem to agree. We pulled the US Consumer Price Index (CPI) series from the Federal Reserve Bank of St. Louis, which republishes data from the Bureau of Labor Statistics (BLS), and compared the CPI category for tenants and household insurance with overall prices, rent and hospital costs from January 2019 to October 2026. The category rose far less than everything else, and the reason is mostly how it is built.\n\nWhat the data shows\n\nBetween January 2019 and October 2026, 93 months, the all-items CPI rose 34.1%. Over the same period the tenants and household insurance index rose just 15.6%. Owners' equivalent rent, the measure BLS uses for the cost of owning a home, rose 39.3%. The broader shelter index rose 38.4%, and hospital and related services rose 39.7%.\n\nPut differently, our calculation of the insurance index divided by the all-items index shows it lost about 13.8% of its value in real terms over the period. In the twelve months to September 2026, the insurance index rose 3.0%, against 3.7% for all items, 3.3% for owners' equivalent rent and 5.4% for hospital services. We used September because the series has no value for October 2025.\n\nWhy the index looks so tame\n\nThe explanation is in the BLS definition. According to the agency's factsheet, the tenants and household insurance index excludes the insurance on physical damage to structures and the liability coverage that homeowners' policies include, as well as insurance on commercial properties. Spending by renters on tenants insurance is included, and only a portion of homeowners spending is counted, to reflect the scope of owners' equivalent rent.\n\nThe weight is also small. In December 2025 the category made up 0.292% of the CPI basket, while owners' equivalent rent made up 26.204%. By our division, owners' equivalent rent carries about 90 times the weight. A category that small cannot move the headline number, and what it measures is closer to contents coverage than to the premium a homeowner pays to insure a house.\n\nOutside estimates paint a different picture. Insurance Journal reported in April 2024 that, according to the brokerage Policygenius, US homeowners insurance costs reached roughly $175 billion in 2023, up 21% on the previous year. We have not tested that figure ourselves, and it measures total spending, not the price of a fixed policy, so it is not directly comparable with a price index. It does show why a homeowner's experience and the CPI can diverge.\n\nWhat this means for you\n\nIf you are budgeting for housing, do not use the CPI insurance line as a guide to your renewal. Ask your insurer or agent what changed in your own premium: your coverage amounts, your deductible, your roof age and your location. Comparing quotes at renewal matters more than any national index. For deposits, the same lesson applies as in our bank deposit analysis: national totals describe the system, and your own balances and policy terms decide your outcome.\n\nHow we calculated this\n\nWe downloaded monthly, not seasonally adjusted index values for five CPI series from January 2019 to October 2026: all items, tenants and household insurance, owners' equivalent rent, shelter, and hospital and related services. Total change is the October 2026 value divided by the January 2019 value, minus one. The real change divides the insurance index change by the all-items change. Year on year compares September 2026 with September 2025. Weights come from BLS relative importance tables for December 2025. Every figure was recomputed in code.\n\nWhat the data cannot tell us\n\nFirst, this index does not measure homeowners premiums, so it cannot confirm or deny that they have risen faster than prices. Second, the series says nothing about differences between states, where premiums and insurer pullbacks vary a great deal. Third, a price index tracks a fixed basket, so it ignores people cutting coverage, raising deductibles or switching insurers to hold bills down. Fourth, the missing October 2025 value means we could not compute an October year-on-year figure. Finally, we used unadjusted data, so short-term moves may reflect seasonal patterns.",
+    "category": "Insurance",
+    "country": "United States",
+    "source_name": "PolicyRix Team analysis of US Bureau of Labor Statistics CPI data via FRED (January 2019 to October 2026)",
+    "source_url": "https://www.bls.gov/cpi/factsheets/tenants-household-insurance.htm",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80",
+    "image_alt": "Suburban houses on a residential street (illustrative)",
+    "video_url": "",
+    "published_at": "2026-12-03T15:00:00Z",
+    "verified_at": "2026-12-03T15:00:00Z",
+    "verification_status": "Verified",
+    "key_points": [
+      "The CPI tenants and household insurance index rose 15.6% from January 2019 to October 2026, versus 34.1% for all items.",
+      "Owners' equivalent rent rose 39.3% and hospital services 39.7% over the same period.",
+      "Adjusted for overall inflation, the insurance index fell about 13.8% in real terms.",
+      "BLS excludes homeowners' coverage on structures and liability from this index, and its December 2025 weight is only 0.292%.",
+      "The index does not measure homeowners premiums, so it cannot show what a renewal will cost you."
+    ],
+    "why_it_matters": "National inflation data barely captures homeowners insurance, so check your own renewal and compare quotes instead of relying on the CPI.",
+    "tags": [
+      "cpi",
+      "home-insurance",
+      "inflation",
+      "analysis",
+      "united-states"
+    ],
+    "reading_time": "5 min read"
+  }
+]
