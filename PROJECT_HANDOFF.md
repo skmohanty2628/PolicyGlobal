@@ -379,3 +379,18 @@ Research findings (Google's site-wide helpful-content signal, YMYL finance is st
 - New guide: lib/guides/what-happens-if-bank-fails.ts, slug what-happens-to-your-money-if-your-bank-fails (Banking, related tool deposit-insurance-coverage-calculator). Registered in lib/guides/index.ts (g22, first) and lib/related.ts (Banking). Sources: FDIC (payment of depositors, priority of payments, dividends, resolutions handbook, no-loss record), FDIC press release and First Citizens 8-K for United Fidelity (closed Nov 27, 2026, $5.9B assets, $5.4B deposits, $4.5B assumed by First Citizens per CNN, $1.83B DIF cost), FDIC CFO report (DIF $153.9B at Dec 31, 2025). Worked example ($400,000 single account: $250,000 insured, $150,000 uninsured, 60/80/100% scenarios) recomputed in code. Own data: Sep 30, 2026 FDIC data, 4,214 banks, 55.3% insured.
 - Next.js build exit 0; validate_json.py passes.
 - Next: Tuesday guide, Wednesday calculator; retry indexing (deposit insurance guide, calculator, new guide, sitemap).
+
+## 2026-12-07 (Monday): Search Console check
+- Performance, last 28 days (to Dec 5): 1 click, 22 impressions, average position 25. Queries seen: insurance replacement cost, fixed vs adjustable mortgage, plus two stray ones. No new clicks yet from the Dec 2 to Dec 4 pieces.
+- Page indexing: 38 indexed (up from 32 on Dec 3), 559 not indexed (down from 560). Reasons: 507 Discovered - currently not indexed (Google backlog, includes old removed URLs), 31 Crawled - currently not indexed, 13 redirects, 3 not found, 2 other 4xx, 2 noindex, 1 duplicate without canonical. All "Not Started" validation.
+- Inspected and confirmed "URL is on Google": FDIC article, CPI article, bank failure guide (indexed within 3 to 4 days of the request).
+- Admin page cleaned up and noindexed (live Dec 5).
+- Still no AdSense review. Wait for steady organic clicks.
+- Next: Tue Dec 8 guide (CDs and early withdrawal penalties), Wed Dec 9 calculator, request indexing for each.
+
+## 2026-12-08 (Tuesday): guide day
+- New guide: lib/guides/cd-early-withdrawal-penalty.ts, slug cd-early-withdrawal-penalty-how-it-works (Banking). Registered as g23 in lib/guides/index.ts and in lib/related.ts (Banking). relatedTool is the deposit insurance calculator for now; swap to the CD penalty calculator after Wednesday's build.
+- Facts: federal minimum 7 days' simple interest in first 6 days, no federal maximum; typical penalty ranges by term (US Bank); bank examples (Ally 60 days on 12 months, AmEx 270 days); formula balance x rate / 365 x days; national average 1-year CD 2.66% on Nov 13, 2026 (Curinos via Experian); tax treatment: 1099-INT Box 2, Schedule 1 adjustment, not for IRA CDs.
+- Worked examples recomputed in code: $20,000 at 4.0%, 180 day penalty = $394.52 vs $266.67 earned after 4 months, net received $19,872.15; switching to 5.0% with 20 months left gains $333.33, net -$61.19, break-even gap 1.184 points; $10,000 at 4.0% 90 day penalty $98.63, 180 day $197.26.
+- Next.js build exit 0; validate_json.py passes.
+- Next: Wed Dec 9 CD early withdrawal penalty calculator (components/tools, app/tools/<slug>/page.tsx, explainer.tsx, lib/tools.ts) using the same numbers; request indexing for the guide after push.
