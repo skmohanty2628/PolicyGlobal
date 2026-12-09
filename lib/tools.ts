@@ -53,4 +53,10 @@ export const TOOLS = [
     short: 'How much of your money at one bank or credit union is insured.',
     icon: '🏦',
   },
+  {
+    slug: 'cd-early-withdrawal-penalty-calculator',
+    title: 'CD Early Withdrawal Penalty Calculator',
+    short: 'See the penalty, what you get back, and whether switching to a higher rate pays.',
+    icon: '💵',
+  },
 ];

@@ -394,3 +394,9 @@ Research findings (Google's site-wide helpful-content signal, YMYL finance is st
 - Worked examples recomputed in code: $20,000 at 4.0%, 180 day penalty = $394.52 vs $266.67 earned after 4 months, net received $19,872.15; switching to 5.0% with 20 months left gains $333.33, net -$61.19, break-even gap 1.184 points; $10,000 at 4.0% 90 day penalty $98.63, 180 day $197.26.
 - Next.js build exit 0; validate_json.py passes.
 - Next: Wed Dec 9 CD early withdrawal penalty calculator (components/tools, app/tools/<slug>/page.tsx, explainer.tsx, lib/tools.ts) using the same numbers; request indexing for the guide after push.
+
+## Dec 9 2026 (Wednesday, calculator day)
+- Built the CD Early Withdrawal Penalty Calculator: /tools/cd-early-withdrawal-penalty-calculator (components/tools/CdPenaltyCalculator.tsx, page.tsx, explainer.tsx, entry in lib/tools.ts, Banking tools in lib/related.ts). Guide relatedTool swapped to it.
+- Defaults match the guide and were recomputed in code: $20,000 at 4.0%, 24 month CD, 4 months held, 180 day penalty: earned $266.67, penalty $394.52, receive $19,872.15 (principal shortfall $127.85); switch to 5.0% with 20 months left: extra $333.33, net -$61.19, break-even gap 1.18 points. $10,000 at 4.0%: 90 day penalty $98.63, 180 day $197.26.
+- LinkedIn post for the CD guide published Dec 8 (Policy Rix profile). Guide URL indexing requested Dec 8.
+- Next: after push, request indexing for the calculator URL; LinkedIn post for the calculator (optional, only if worth a separate post); Friday Dec 11 guide; Monday Dec 14 Search Console check.

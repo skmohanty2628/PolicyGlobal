@@ -8,7 +8,7 @@ export const guide: Guide = {
   readingMinutes: 8,
   published: '2026-12-08',
   updated: '2026-12-08',
-  relatedTool: "deposit-insurance-coverage-calculator",
+  relatedTool: "cd-early-withdrawal-penalty-calculator",
   intro: "A certificate of deposit pays a fixed rate in exchange for a promise: you leave the money alone until the term ends. If you break that promise, the bank charges an early withdrawal penalty, and many savers only learn how large it is when they need the cash. The rule of thumb that the penalty only costs you some interest is not always true. On many CDs the penalty can be bigger than the interest you have earned so far, which means the bank takes the difference from your original deposit. This guide explains how the penalty is calculated, what is typical for each term, how to work out whether breaking a CD to chase a higher rate is worth it, and how the penalty is treated at tax time. Every number in the examples is recomputed line by line.",
   sections: [
     {
