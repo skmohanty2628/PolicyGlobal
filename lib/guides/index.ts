@@ -22,9 +22,10 @@ import { guide as g20 } from './flood-insurance';
 import { guide as g21 } from './deposit-insurance';
 import { guide as g22 } from './what-happens-if-bank-fails';
 import { guide as g23 } from './cd-early-withdrawal-penalty';
+import { guide as g24 } from './cd-vs-high-yield-savings';
 
 export type { Guide };
-export const GUIDES: Guide[] = [g23, g22, g21, g20, g19, g18, g17, g16, g15, g14, g9, g10, g11, g12, g13, g1, g2, g3, g4, g5, g6, g7, g8];
+export const GUIDES: Guide[] = [g24, g23, g22, g21, g20, g19, g18, g17, g16, g15, g14, g9, g10, g11, g12, g13, g1, g2, g3, g4, g5, g6, g7, g8];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug) ?? null;
 export const guideWords = (g: Guide) =>

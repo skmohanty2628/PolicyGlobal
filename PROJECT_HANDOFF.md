@@ -400,3 +400,18 @@ Research findings (Google's site-wide helpful-content signal, YMYL finance is st
 - Defaults match the guide and were recomputed in code: $20,000 at 4.0%, 24 month CD, 4 months held, 180 day penalty: earned $266.67, penalty $394.52, receive $19,872.15 (principal shortfall $127.85); switch to 5.0% with 20 months left: extra $333.33, net -$61.19, break-even gap 1.18 points. $10,000 at 4.0%: 90 day penalty $98.63, 180 day $197.26.
 - LinkedIn post for the CD guide published Dec 8 (Policy Rix profile). Guide URL indexing requested Dec 8.
 - Next: after push, request indexing for the calculator URL; LinkedIn post for the calculator (optional, only if worth a separate post); Friday Dec 11 guide; Monday Dec 14 Search Console check.
+
+## Dec 10 2026 (daily indexing run, owner asked for 10 pages per day)
+- Search Console: 38 indexed, 560 not indexed (mostly old pruned news, Google backlog). Sitemap has 115 URLs.
+- Checked via URL Inspection. Already indexed (skip): all older guides (compound interest, house affordability DTI, fixed vs adjustable, home insurance replacement cost, health plan comparison, complaint/ombudsman, flood, deposit insurance, real return, bank fails), tools (deposit insurance, mortgage refinance, rate change EMI, mortgage affordability).
+- Indexing requested Dec 10 (10): guides higher-emi-or-longer-tenure-when-loan-rates-rise, apr-vs-interest-rate-difference, when-to-refinance-mortgage-break-even, percentage-deductible-home-insurance-wind-hail-hurricane, how-reinsurance-works, how-to-file-an-insurance-claim, how-to-read-life-insurer-results-vnb-embedded-value-solvency, what-is-a-combined-ratio-insurance, how-central-bank-rates-affect-mortgages-and-savings, how-auto-insurance-premiums-are-priced.
+- Requested earlier: CD guide (Dec 8), CD calculator (Dec 9).
+- Still to check next run: guides deductible-copay-coinsurance-explained, term-vs-whole-life-insurance; tools loan-emi, life-insurance-needs, deductible-break-even, health-plan-cost-comparison, compound-interest; then the 72 news analyses (inspect each, request only if "URL is not on Google"); about, other static pages.
+- Method: inspect box at top, type URL, Return, wait about 15s, "URL is not on Google" means request indexing (button right of the card), wait for "Indexing requested", dismiss. Stop at "Quota exceeded".
+
+## Dec 11 2026 (Friday, guide day)
+- New guide: /guides/cd-vs-high-yield-savings-account-which-pays-more (lib/guides/cd-vs-high-yield-savings.ts, registered in index.ts as g24 and in related.ts Banking). relatedTool: compound-interest-calculator.
+- Facts used (researched Dec 11): Fed raised target range 25bp to 4.00%-4.25% on Dec 9 2026 (12-0, second hike in three meetings, median projects two more hikes in 2027, 4.6% end 2027, PCE inflation 3.8% through Oct; source stockanalysis.com summary of Fed statement, federalreserve.gov press release). Bankrate: national average savings 0.57% APY (Nov 30 2026), top HYSA 4.40% (Nov 23). NerdWallet Dec 7 2026: 1-year CD up to 4.65%, 5-year up to 5.00%.
+- Worked numbers recomputed in code: $20,000, 1 year: CD 4.65% = $930.00; HYSA 4.40% flat = $880.00; HYSA to 4.90% after 6 months = $929.94 (needs 4.90% second half to tie); HYSA to 3.90% = $829.94. 5 years: CD 5.00% = $5,525.63; HYSA 4.40% = $4,804.61; avg 4.60% = $5,043.12; path 4.4/4.8/5.0/4.8/4.4 = $5,138.70 (avg 4.68%); 5.20% = $5,769.66. After tax at 24%: $706.80 vs $668.80. 90 day penalty on 1-year CD = $229.32.
+- Daily indexing job (12:43 PM ET) is scheduled; it needs the computer on. Next: request indexing for this guide after push (counts toward the 10).
+- Monday Dec 14: Search Console check. Tuesday Dec 15: next guide.
